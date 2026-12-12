@@ -55,6 +55,7 @@ A curated list of awesome resources for science and academia with a bias towards
  ##### Editing software
  - [Inkscape](https://inkscape.org/)
 - [Scientific-inkscape plugin](https://github.com/burghoff/Scientific-Inkscape)
+- [Data Figure Studio](https://www.gofigure.online)
  ##### Getting logos, icons, ect.
    - [Biorender](https://www.biorender.com/)
    - [SVG repo](https://www.svgrepo.com/)
