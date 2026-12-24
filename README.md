@@ -64,6 +64,7 @@ A curated list of awesome resources for science and academia with a bias towards
  ##### Tips and automated toolboxes to beautify figures
 - MATLAB: [Plot beautifier - MATLAB](https://github.com/Julie-Fabre/prettify_matlab)
 - Python: [Pylustrator](https://github.com/rgerum/pylustrator)
+- Python: [Tavotto](https://github.com/Tavotto/Tavotto)
 - [Python] [tips by Guido Meijer](https://bsky.app/profile/guidomeijer.com/post/3m3cdjoedfk2l)
  
  
