@@ -81,6 +81,7 @@ A curated list of awesome resources for science and academia with a bias towards
 ### Reproducible research 
 - [Open, rigorous and reproducible research: A practitioner’s handbook](https://stanforddatascience.github.io/best-practices/index.html)
 - [Open science course - Neuromatch](https://openscience.neuromatch.io/)
+- [Protomatter reference checker: checks pasted DOIs and PMIDs against Crossref and Europe PMC for official retractions, expressions of concern and corrections](https://atavacron.com/protomatter/references/)
   
 ### Coding 
 #### Learning to code
